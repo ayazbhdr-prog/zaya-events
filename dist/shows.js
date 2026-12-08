@@ -819,14 +819,14 @@ window.ZAYA_SHOWS = [
   },
   {
     "id": "cany-land-kids-festival",
-    "title": "Cany Land Kids Festival",
+    "title": "Candy Land Kids Festival",
     "filter": "kids",
     "category": "Çocuk Dünyası",
     "icon": "kids",
     "accent": "#f4cb69",
     "image": "assets/catalog/images/cany-land-kids-festival.webp",
     "thumbnail": "assets/catalog/images/cany-land-kids-festival-thumb.webp",
-    "imageAlt": "Cany Land Kids Festival katalog görseli",
+    "imageAlt": "Candy Land Kids Festival katalog görseli",
     "duration": null,
     "performers": null,
     "rider": [

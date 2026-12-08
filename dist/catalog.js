@@ -72,6 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if(hasCatalog) $$('.catalog-filters button').forEach(button=>button.addEventListener('click',()=>{
     if(button.getAttribute('aria-pressed')==='true') return;
     $$('.catalog-filters button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+    try{const u=new URL(location.href);u.searchParams.set('kategori',button.dataset.filter);history.replaceState(null,'',u);}catch(e){}
     searchInput.value='';
     cancelExit();
     const outgoing=[...list.children];
