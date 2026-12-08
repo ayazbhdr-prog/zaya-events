@@ -983,9 +983,9 @@ body[data-page="shows"] .header:not(.is-scrolled) .lang-switch span.on{backgroun
 @media(prefers-reduced-motion:reduce){.flick-card,.is-open .flick-body,.flick-spine{transition:none}}
 
 /* Separate pages (Hizmetler / Hakkında / İletişim): content starts below the header */
-body.subpage main>section:first-child{padding-top:calc(104px + 72px)}
+body.subpage main>section:first-of-type{padding-top:calc(104px + 72px)}
 body.subpage main{min-height:calc(100svh - 120px)}
-@media(max-width:760px){body.subpage main>section:first-child{padding-top:calc(84px + 44px)}}
+@media(max-width:760px){body.subpage main>section:first-of-type{padding-top:calc(84px + 44px)}}
 .desktop-nav a.is-current:after{transform:scaleX(1)}
 
 /* Hakkında page: light ground, dark header like the shows page */
@@ -1177,3 +1177,24 @@ footer .wordmark::before{width:56px;margin-right:0}
 .sp-rider li{font-size:15px;line-height:1.5;color:#a1a1a6;padding-left:16px;position:relative}
 .sp-rider li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:1px;background:#C91B2C}
 .sp-rider-note{margin-top:28px;font-size:14px;color:#86868b}
+
+
+/* ---- Review fixes (Dec) ---- */
+/* Showcase cards: deeper floor so the title and line stay readable over busy posters */
+.flick-card .flick-shade{background:linear-gradient(180deg,#0612175e 0%,transparent 28%,#06121740 46%,#061217d9 72%,#061217f7 100%)}
+.flick-facts,.flick-facts span{color:#f5f5f7!important;text-shadow:0 1px 12px #000c}
+.flick-title{text-shadow:0 2px 18px #0009}
+/* Scrolled header: solid enough that content never shows through */
+.header.is-scrolled{background:rgba(8,9,11,.92)!important}
+.header.is-scrolled .wordmark>span{color:#FF3B4A}
+/* Hero: quiet scrim behind the red line and the collection block */
+.hero-shade{background:linear-gradient(90deg,#000000c7,#00000059 45%,#0000 70%),linear-gradient(0deg,#000000d9,#0000 50%),radial-gradient(40% 45% at 88% 80%,#000000a6,#0000 70%)!important}
+.hero .accent,.hero-collection{text-shadow:0 2px 24px #000a}
+/* Day/night scene: readable headline over bright frames */
+.scene-shade{background:linear-gradient(90deg,#000000e0,#00000066 60%,#0000),linear-gradient(0deg,#000000e6,#0000 55%)!important}
+.scene-content h2,.scene-content p{text-shadow:0 2px 20px #000c}
+@media(max-width:760px){.scene-content{padding-top:112px!important}}
+/* "Referanslarımız." the dot sits tight */
+.references-heading h2{letter-spacing:-.035em}
+.references-heading h2 span{margin-left:-.04em;letter-spacing:0}
+.catalog .catalog-filters button[aria-pressed=true]{color:#fff!important}

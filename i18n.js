@@ -61,7 +61,7 @@
     'Oteller & Resortlar.': 'Hotels & Resorts.', 'Sezon boyunca.': 'All season long.',
     'Haftalık rotasyonla her akşam farklı bir gösteri. Dans şovları, canlı müzik, kültür geceleri ve tema partilerini tesisinizin misafir profiline ve sezonun temposuna göre bir araya getiriyoruz.': 'A different show every evening on a weekly rotation. We bring together dance shows, live music, culture nights and theme parties to suit your guests and the rhythm of the season.',
     'Dans şovları': 'Dance shows', 'Canlı müzik': 'Live music', 'Tema partileri': 'Theme parties',
-    'Pool Partileri.': 'Pool Parties.', 'Gündüz programları.': 'Daytime programmes.',
+    'Pool Partiler.': 'Pool Parties.', 'Gündüz programları.': 'Daytime programmes.',
     'Havuz başına hareket katan pool partileri ve gündüz etkinlikleri. Eğlenceyi tesisinizin atmosferine ve misafirlerinizin gün içindeki ritmine göre şekillendiriyoruz.': 'Pool parties and daytime events that bring the pool deck to life, shaped around your resort’s atmosphere and your guests’ day.',
     'Pool partileri': 'Pool parties', 'Gündüz etkinlikleri': 'Daytime events',
     'Kurumsal Etkinlikler.': 'Corporate Events.', 'Markanıza özel.': 'Made for your brand.',
@@ -116,6 +116,11 @@
     'Genişletilmiş dans grubu': 'Extended dance troupe',
     'Kadro ve dekor tesisinize ve bütçenize göre genişletilebilir.': 'Cast and décor can be extended to suit your resort and budget.',
     'Standart kurulum': 'Standard set-up',
+    'Hizmetler — ZAYA Events': 'Services — ZAYA Events',
+    'Hakkında — ZAYA Events': 'About — ZAYA Events',
+    'İletişim — ZAYA Events': 'Contact — ZAYA Events',
+    'Şov — ZAYA Events': 'Show — ZAYA Events',
+    'Şovlar — ZAYA Events 2027 Koleksiyonu': 'Shows — ZAYA Events 2027 Collection',
     'ZAYA HAKKINDA': 'ABOUT ZAYA', 'HİKÂYEMİZ': 'OUR STORY', 'Her sahnenin': 'Every stage', 'kendi hikâyesi var.': 'has its own story.',
     'ZAYA Events bir sahne prodüksiyon şirketidir. Dünyanın dört bir yanından sanatçılarla çalışıyor; otel animasyon programlarına, kurumsal etkinliklere ve gala gecelerine özgün şovlar kazandırıyoruz.': 'ZAYA Events is a stage production company. We work with artists from all over the world to bring original shows to hotel entertainment programmes, corporate events and gala nights.',
     'Her prodüksiyonu sahnenin ölçüsüne, misafir profiline ve sezonun temposuna göre uyarlıyoruz.': 'Every production is tailored to the size of the stage, the guest profile and the pace of the season.',
@@ -229,6 +234,7 @@
     setTimeout(() => {
       translate(document.body);
       document.title = tr2en(document.title) ?? document.title;
+      document.querySelectorAll('a[href*="wa.me/"]').forEach(a => { const u = new URL(a.href); if (u.searchParams.has('text')) { u.searchParams.set('text', 'Hello, I would like information about the 2027 season.'); a.href = u.toString(); } });
       new MutationObserver(list => list.forEach(m => {
         if (m.type === 'childList') m.addedNodes.forEach(node => node.nodeType === 1 ? translate(node) : node.nodeType === 3 && node.parentElement && translate(node.parentElement));
         else if (m.type === 'characterData' && m.target.parentElement) translate(m.target.parentElement);

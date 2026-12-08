@@ -84,7 +84,7 @@ window.ZAYA_STORIES = {
   },
   'cany-land-kids-festival': {
     tagline: 'Şeker renklerinde bir çocuk festivali.',
-    story: ['Cany Land Kids Festival, renkli dekor, animasyon karakterleri, oyunlar ve mini gösterilerle çocuklar için kurulan bir festival alanı.', 'Çocukların gün boyu hatırlayacağı, ebeveynlerin de rahatça izleyebileceği bir program. Aile tesislerinin en sevilen gündüz etkinliklerinden.'],
+    story: ['Candy Land Kids Festival, renkli dekor, animasyon karakterleri, oyunlar ve mini gösterilerle çocuklar için kurulan bir festival alanı.', 'Çocukların gün boyu hatırlayacağı, ebeveynlerin de rahatça izleyebileceği bir program. Aile tesislerinin en sevilen gündüz etkinliklerinden.'],
     moments: ['Mini kulüp', 'Aile günü', 'Gündüz programı']
   },
   'kids-festival-circus': {
